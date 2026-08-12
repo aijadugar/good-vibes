@@ -57,3 +57,29 @@ h1 { margin: 0; color: #fff8e9; font-size: clamp(3rem, 8vw, 5.5rem); font-weight
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 
 .dark { color-scheme: dark; }
+
+.shuffle-button.active {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.track-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.track-title,
+.track-artist {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player-actions {
+  flex-shrink: 0;
+}
+
+.icon-button,
+.play-button {
+  flex-shrink: 0;
+}
